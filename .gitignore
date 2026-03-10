@@ -1,0 +1,8 @@
+#Intelij Idea
+*.iml
+.idea
+
+#OSX
+.DS_Store
+
+.github/scripts/node_modules
